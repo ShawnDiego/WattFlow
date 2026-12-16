@@ -1,0 +1,473 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		11EACD4CE05412E99B52A93C /* HIDSensors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362972A22DDE6A1421954BF8 /* HIDSensors.swift */; };
+		23A00FF3D40652B33895D21D /* Live.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF10D26238A625E7F1E2781B /* Live.swift */; };
+		5B50BEF4E38C1272C5D79E08 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC57975B4B7C94EDE32AF4B /* Formatting.swift */; };
+		6593589BA05BF47D81AC58EF /* PowerActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968BC05CD4566593540C0B81 /* PowerActivity.swift */; };
+		795EDF27A0E956C7013F56D6 /* PowerActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968BC05CD4566593540C0B81 /* PowerActivity.swift */; };
+		B9E205EE389953C7D8BE2B2A /* WattIsland.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FA548337100FB72387BD2242 /* WattIsland.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BE2D0C78583BBB421C2534E9 /* WattFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9975AA12BF8506F76B33D443 /* WattFlow.swift */; };
+		DAA7728BC82DC546966CA58F /* Widget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C928C7C21A6AF973084DEEFE /* Widget.swift */; };
+		F9198669EFD5963917694780 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90264EB588BF70A97F55584F /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DA615289B1F9E9617794047E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0BD152F1EA3A15F15AE82726 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8513002388D74A19772EC83E;
+			remoteInfo = WattIsland;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		94E61BADB9363DB6AC7EEF0E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B9E205EE389953C7D8BE2B2A /* WattIsland.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2BF06D05F7C1B76679E28218 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		362972A22DDE6A1421954BF8 /* HIDSensors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HIDSensors.swift; sourceTree = "<group>"; };
+		41D07CF356E5FE99297F4D6B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		74E1170CF0A93B025507A076 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		7F2E70E87B95B4571DBDAB8B /* WattFlow.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WattFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		90264EB588BF70A97F55584F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		968BC05CD4566593540C0B81 /* PowerActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerActivity.swift; sourceTree = "<group>"; };
+		9975AA12BF8506F76B33D443 /* WattFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WattFlow.swift; sourceTree = "<group>"; };
+		C928C7C21A6AF973084DEEFE /* Widget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widget.swift; sourceTree = "<group>"; };
+		CDC57975B4B7C94EDE32AF4B /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		FA548337100FB72387BD2242 /* WattIsland.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = WattIsland.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF10D26238A625E7F1E2781B /* Live.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Live.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3ADD5E69D16690DF36EEF72C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				968BC05CD4566593540C0B81 /* PowerActivity.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		845302EBF0EAC69B67BBC1A9 /* Island */ = {
+			isa = PBXGroup;
+			children = (
+				41D07CF356E5FE99297F4D6B /* Info.plist */,
+				C928C7C21A6AF973084DEEFE /* Widget.swift */,
+			);
+			path = Island;
+			sourceTree = "<group>";
+		};
+		85A44F22B0BFF3AE6F1480F9 = {
+			isa = PBXGroup;
+			children = (
+				C158B11AFCD3926F7D6BA8CB /* App */,
+				845302EBF0EAC69B67BBC1A9 /* Island */,
+				3ADD5E69D16690DF36EEF72C /* Shared */,
+				9784185A4D8B9D674070303A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9784185A4D8B9D674070303A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7F2E70E87B95B4571DBDAB8B /* WattFlow.app */,
+				FA548337100FB72387BD2242 /* WattIsland.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C158B11AFCD3926F7D6BA8CB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				90264EB588BF70A97F55584F /* Assets.xcassets */,
+				CDC57975B4B7C94EDE32AF4B /* Formatting.swift */,
+				362972A22DDE6A1421954BF8 /* HIDSensors.swift */,
+				2BF06D05F7C1B76679E28218 /* Info.plist */,
+				74E1170CF0A93B025507A076 /* LICENSE */,
+				FF10D26238A625E7F1E2781B /* Live.swift */,
+				9975AA12BF8506F76B33D443 /* WattFlow.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8513002388D74A19772EC83E /* WattIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC99B10ACA12F303ED2BA4F8 /* Build configuration list for PBXNativeTarget "WattIsland" */;
+			buildPhases = (
+				250FADF05DD4D21E97F1D902 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WattIsland;
+			packageProductDependencies = (
+			);
+			productName = WattIsland;
+			productReference = FA548337100FB72387BD2242 /* WattIsland.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A3FB8AEB70357341A4278585 /* WattFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A4DDED74607BBF5A36B5FB3 /* Build configuration list for PBXNativeTarget "WattFlow" */;
+			buildPhases = (
+				FD4AEA6D67DC61F9932B6C88 /* Sources */,
+				38048F13249441B748DD3EA7 /* Resources */,
+				94E61BADB9363DB6AC7EEF0E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4514D72C7546A18FDE0A2AB /* PBXTargetDependency */,
+			);
+			name = WattFlow;
+			packageProductDependencies = (
+			);
+			productName = WattFlow;
+			productReference = 7F2E70E87B95B4571DBDAB8B /* WattFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0BD152F1EA3A15F15AE82726 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8513002388D74A19772EC83E = {
+						DevelopmentTeam = N9X59A9RBT;
+					};
+					A3FB8AEB70357341A4278585 = {
+						DevelopmentTeam = N9X59A9RBT;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6ADE5D080E9B78054D45F417 /* Build configuration list for PBXProject "WattFlow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 85A44F22B0BFF3AE6F1480F9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9784185A4D8B9D674070303A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A3FB8AEB70357341A4278585 /* WattFlow */,
+				8513002388D74A19772EC83E /* WattIsland */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		38048F13249441B748DD3EA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9198669EFD5963917694780 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		250FADF05DD4D21E97F1D902 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6593589BA05BF47D81AC58EF /* PowerActivity.swift in Sources */,
+				DAA7728BC82DC546966CA58F /* Widget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD4AEA6D67DC61F9932B6C88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B50BEF4E38C1272C5D79E08 /* Formatting.swift in Sources */,
+				11EACD4CE05412E99B52A93C /* HIDSensors.swift in Sources */,
+				23A00FF3D40652B33895D21D /* Live.swift in Sources */,
+				795EDF27A0E956C7013F56D6 /* PowerActivity.swift in Sources */,
+				BE2D0C78583BBB421C2534E9 /* WattFlow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D4514D72C7546A18FDE0A2AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8513002388D74A19772EC83E /* WattIsland */;
+			targetProxy = DA615289B1F9E9617794047E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		31A9BC1643F01487B0B9F1A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N9X59A9RBT;
+				INFOPLIST_FILE = Island/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Diego.WattFlow.Island;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		652496B0142D6B468061FA95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6DE250EB745BAB59895E696F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N9X59A9RBT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "充电功率";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Diego.WattFlow;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		850651301C5F0A0ED246184B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8E5255B313926B9CD626924D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N9X59A9RBT;
+				INFOPLIST_FILE = Island/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Diego.WattFlow.Island;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E77B8A03C2F74BC7236DF705 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N9X59A9RBT;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "充电功率";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Diego.WattFlow;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A4DDED74607BBF5A36B5FB3 /* Build configuration list for PBXNativeTarget "WattFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DE250EB745BAB59895E696F /* Debug */,
+				E77B8A03C2F74BC7236DF705 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6ADE5D080E9B78054D45F417 /* Build configuration list for PBXProject "WattFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				652496B0142D6B468061FA95 /* Debug */,
+				850651301C5F0A0ED246184B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AC99B10ACA12F303ED2BA4F8 /* Build configuration list for PBXNativeTarget "WattIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E5255B313926B9CD626924D /* Debug */,
+				31A9BC1643F01487B0B9F1A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0BD152F1EA3A15F15AE82726 /* Project object */;
+}
