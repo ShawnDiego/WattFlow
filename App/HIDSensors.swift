@@ -1,5 +1,16 @@
 import Foundation
 
+enum TemperatureGroup: String, CaseIterable, Identifiable {
+    case battery = "电池"
+    case charging = "充电相关"
+    case flash = "闪存"
+    case powerDie = "电源管理芯片"
+    case powerOther = "电源管理其他传感器"
+    case haptics = "触感反馈"
+    case other = "其他"
+    var id: String { rawValue }
+}
+
 /// Reads Apple's vendor power and temperature sensors through the private
 /// `IOHIDEventSystemClient` API. A sandboxed app can create one client and copy sensor
 /// events from it; additional clients in the same process return NaN, so a single
@@ -17,7 +28,7 @@ import Foundation
 ///   VQ0l, VP0u    battery-side voltages
 ///   TG0B/C/H/V    the four "gas gauge battery" temperatures
 final class HIDSensors {
-    struct Reading: Identifiable {
+    struct Reading: Identifiable, Codable {
         let id: Int
         let name: String
         /// SMC key from the service's LocationID, e.g. "IQ0u". Empty when not published.
@@ -25,6 +36,56 @@ final class HIDSensors {
         /// HID usage: 2 = current (A), 3 = voltage (V), 5 = temperature (°C).
         let usage: Int
         let value: Double
+        /// Stable within a device when the same sensor services are enumerated again.
+        let identity: String
+
+        init(id:Int, name:String, key:String, usage:Int, value:Double, identity:String? = nil) {
+            self.id = id
+            self.name = name
+            self.key = key
+            self.usage = usage
+            self.value = value
+            self.identity = identity ?? Self.identity(name:name,key:key,usage:usage,ordinal:id)
+        }
+
+        static func identity(name:String,key:String,usage:Int,ordinal:Int) -> String {
+            "\(usage)|\(key.utf8.count):\(key)|\(name.utf8.count):\(name)|\(ordinal)"
+        }
+
+        var temperatureGroup: TemperatureGroup {
+            if name == "gas gauge battery" { return .battery }
+            if name.hasPrefix("Charger ") { return .charging }
+            if name == "NAND CH0 temp" { return .flash }
+            if name.hasPrefix("PMU tdie") { return .powerDie }
+            if name.hasPrefix("PMU ") { return .powerOther }
+            if name == "AppleHapticsSupportTemperatureReporter" { return .haptics }
+            return .other
+        }
+
+        var chineseTemperatureName: String {
+            if name == "gas gauge battery" { return "电池电量计温度" }
+            if name == "NAND CH0 temp" { return "闪存通道 0 温度" }
+            if name.hasPrefix("PMU tdie") { return "电源管理芯片温度 \(name.dropFirst(8))" }
+            if name.hasPrefix("PMU tdev") { return "电源管理传感器 tdev\(name.dropFirst(8))" }
+            if name == "PMU tcal" { return "电源管理传感器 tcal" }
+            if name.hasPrefix("Charger ") { return "充电相关温度传感器" }
+            if name == "AppleHapticsSupportTemperatureReporter" { return "触感反馈温度报告" }
+            return "其他温度传感器"
+        }
+
+        var temperatureDescription: String {
+            switch temperatureGroup {
+            case .battery: return "名称显示它与电池电量计有关。不同测温点的具体位置和含义没有公开说明。"
+            case .charging: return "名称显示它与充电相关；不能据此判断为外部充电器的温度。"
+            case .flash: return "名称显示它与闪存通道有关，具体测温位置没有公开说明。"
+            case .powerDie: return "名称显示它与电源管理芯片有关，具体芯片和测温位置没有公开说明。"
+            case .powerOther:
+                if name == "PMU tcal" { return "名称中的 tcal 可能代表参考或校准数据，不一定是实时温度，具体含义未知。" }
+                return "名称显示它与电源管理有关，具体测温位置和用途没有公开说明。"
+            case .haptics: return "名称显示它与触感反馈温度报告有关，具体测温位置没有公开说明。"
+            case .other: return "暂未识别该传感器的用途或具体测温位置。"
+            }
+        }
 
         var formatted: String {
             switch usage {
@@ -128,7 +189,12 @@ final class HIDSensors {
 
     /// Current values of every discovered sensor. Sensors that return NaN are skipped.
     func read() -> [Reading] {
-        services.enumerated().compactMap { index, service in
+        var ordinals: [String:Int] = [:]
+        return services.enumerated().compactMap { index, service in
+            let base = Reading.identity(name:service.name,key:service.key,usage:service.usage,ordinal:0)
+            let ordinal = ordinals[base,default:0]
+            ordinals[base] = ordinal + 1
+            let identity = Reading.identity(name:service.name,key:service.key,usage:service.usage,ordinal:ordinal)
             let count = Self.oversampledKeys.contains(service.key) ? Self.oversampleCount : 1
             let samples = (0..<count).compactMap { _ in sample(service) }.filter(\.isFinite)
             guard !samples.isEmpty else { return nil }
@@ -136,7 +202,7 @@ final class HIDSensors {
             // On iOS 27 several PMU rail keys (IP3l, IP5l, VP0b, VP2l, ...) read between 14,800 and
             // 16,450, or below -17,000, on every sample. No current, voltage, or temperature here is that large.
             guard value.isFinite, abs(value) < 1000 else { return nil }
-            return Reading(id: index, name: service.name, key: service.key, usage: service.usage, value: value)
+            return Reading(id:index,name:service.name,key:service.key,usage:service.usage,value:value,identity:identity)
         }
     }
 }
